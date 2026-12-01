@@ -1,8 +1,9 @@
 [project]
 name = "odoo-addons-sygel-technology-sy-l10n-spain"
-version = "18.0.20260323.0"
+version = "18.0.20261201.0"
 dependencies = [
     "odoo-addon-l10n_es_aeat_mod303_print==18.0.*",
+    "odoo-addon-sy_l10n_es_vat_prorate_purchase==18.0.*",
 ]
 classifiers=[
     "Programming Language :: Python",

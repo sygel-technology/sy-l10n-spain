@@ -22,6 +22,7 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [l10n_es_aeat_mod303_print](l10n_es_aeat_mod303_print/) | 18.0.1.0.0 |  | PDF del model 303
+[sy_l10n_es_vat_prorate_purchase](sy_l10n_es_vat_prorate_purchase/) | 18.0.1.0.0 |  | Manage special VAT prorate from purchase order lines
 
 [//]: # (end addons)
 
